@@ -1,0 +1,304 @@
+/* リセット */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 基本スタイル */
+body {
+    font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', serif;
+    line-height: 1.8;
+    color: #333;
+    background-color: #faf8f3;
+}
+
+/* ヘッダー */
+.header {
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 3px solid #d4af37;
+}
+
+.header-content {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.shrine-name {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    font-weight: 400;
+    letter-spacing: 0.15em;
+}
+
+.shrine-subtitle {
+    font-size: 1.2rem;
+    font-weight: 300;
+cat > style.css << 'EOF'
+/* リセット */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 基本スタイル */
+body {
+    font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', serif;
+    line-height: 1.8;
+    color: #333;
+    background-color: #faf8f3;
+}
+
+/* ヘッダー */
+.header {
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 3px solid #d4af37;
+}
+
+.header-content {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.shrine-name {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    font-weight: 400;
+    letter-spacing: 0.15em;
+}
+
+.shrine-subtitle {
+    font-size: 1.2rem;
+    font-weight: 300;
+    letter-spacing: 0.1em;
+    opacity: 0.9;
+}
+
+/* ナビゲーション */
+.navbar {
+    background-color: #ecf0f1;
+    padding: 0;
+    border-bottom: 1px solid #bdc3c7;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.nav-list li {
+    flex: 1;
+    min-width: 150px;
+    text-align: center;
+}
+
+.nav-list a {
+    display: block;
+    padding: 15px 10px;
+    color: #2c3e50;
+    text-decoration: none;
+    font-size: 0.95rem;
+    border-right: 1px solid #bdc3c7;
+    transition: background-color 0.3s ease;
+}
+
+.nav-list li:last-child a {
+    border-right: none;
+}
+
+.nav-list a:hover {
+    background-color: #d5dbdb;
+    color: #34495e;
+}
+
+/* メインコンテンツ */
+.main-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* セクション共通 */
+section {
+    margin-bottom: 60px;
+    padding: 40px;
+    background-color: white;
+    border-left: 4px solid #d4af37;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+    font-size: 2rem;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #ecf0f1;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+}
+
+section h3 {
+    font-size: 1.3rem;
+    color: #34495e;
+    margin: 20px 0 10px 0;
+    font-weight: 400;
+}
+
+section p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+/* イントロダクション */
+.intro {
+    background: linear-gradient(to right, #faf8f3, white);
+    border-left: 4px solid #d4af37;
+}
+
+.intro-text p {
+    font-size: 1.1rem;
+    line-height: 2;
+    color: #2c3e50;
+}
+
+/* 神社について */
+.about-content p {
+    margin-bottom: 20px;
+}
+
+/* 御祭神 */
+.deities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.deity {
+    padding: 20px;
+    background-color: #faf8f3;
+    border-left: 3px solid #d4af37;
+}
+
+.deity h3 {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+.deity p {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+/* 祭り・行事 */
+.festivals-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.festival {
+    padding: 20px;
+    background-color: #faf8f3;
+    border-left: 3px solid #d4af37;
+}
+
+.festival h3 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+.festival p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+.festival strong {
+    color: #d4af37;
+}
+
+/* ご祈願 */
+.prayers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.prayer-item {
+    padding: 20px;
+    background-color: #faf8f3;
+    border-left: 3px solid #d4af37;
+    text-align: center;
+}
+
+.prayer-item h4 {
+    color: #d4af37;
+    margin-bottom: 10px;
+    font-size: 1rem;
+}
+
+.prayer-item p {
+    color: #666;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+/* アクセス */
+.access-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+}
+
+.location, .directions, .contact-info {
+    padding-bottom: 20px;
+}
+
+.location h3, .directions h3, .contact-info h3 {
+    color: #d4af37;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.directions ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.directions li {
+    padding: 8px 0;
+    padding-left: 20px;
+    position: relative;
+    color: #666;
+    font-size: 0.95rem;
+}
+
+.directions li:before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: #d4af37;
+}
+
+/* お問い合わせ */
+.contact {
+    background-color: #faf8f3;
+}
+
+.contact-f
+Ctrl + C
+ls -la
